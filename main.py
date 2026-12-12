@@ -11,6 +11,8 @@ Deterministic: no network, no clock, no randomness.
 """
 import os
 
+# Craft pass: kept 'foaming' before brown butter because it signals the
+# exact moment to add the crushed potatoes, making the method cookable.
 ENTRY = (
     "Potatoes, butter, lemon: boil in skins, crush flat, fry in foaming "
     "brown butter till lacy, finish with lemon juice — steakhouse crust, pennies."
